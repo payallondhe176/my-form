@@ -1,0 +1,33 @@
+import React, { useEffect, useState } from 'react'
+import './App.css'
+import ShowAll from './components/ShowAll'
+import EmployeeForm from './components/EmployeeForm'
+
+const App = () => {
+  let [count, setCount] = useState(0)
+  let [add, setAdd] = useState(0)
+  let [update, setUpdate] = useState(null)
+  let [change , setChange] = useState(0)
+
+  const handleAdd = (e) => {
+    setAdd(add + e)
+    setUpdate(null)
+  }
+
+  const acceptUpdate = (e) => {
+    setUpdate(e)
+  }
+    return (
+      <div>
+      <center>
+        <h1>
+          Welcome to my Effect
+        </h1>
+        <EmployeeForm added={handleAdd} updateThisEmp={update} />
+        <ShowAll empAdded={add} updateEmp={acceptUpdate} />
+      </center>
+    </div>
+  )
+}
+export default App
+
