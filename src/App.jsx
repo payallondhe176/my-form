@@ -17,6 +17,9 @@ const App = () => {
   const acceptUpdate = (e) => {
     setUpdate(e)
   }
+
+
+  const a = 10;
     return (
       <div>
       <center>
