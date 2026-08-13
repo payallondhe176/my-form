@@ -24,8 +24,11 @@ const App = () => {
       <div>
       <center>
         <h1>
-          Welcome to my Effect
-        </h1>
+<<<<<<< HEAD
+<h1>Welcome to Employee Management System</h1>
+=======
+<h1>Welcome to Employee Management Application</h1>
+>>>>>>> feature
         <EmployeeForm added={handleAdd} updateThisEmp={update} />
         <ShowAll empAdded={add} updateEmp={acceptUpdate} />
       </center>
